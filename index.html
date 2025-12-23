@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Doçuras da Helena - Cardápio Digital</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Top Cart Bar -->
+    <div id="top-cart-bar" class="top-cart-bar hidden">
+        <div class="cart-info">
+            <span class="cart-count-badge">0</span> itens no carrinho
+        </div>
+        <button id="checkout-btn-top" class="checkout-btn-sm">Finalizar Pedido</button>
+    </div>
+
+    <div class="menu-container">
+        <header>
+            <img src="/logo-removebg-preview.png" alt="Doçuras da Helena Logo" class="logo">
+            <div class="sparkle-container"></div>
+        </header>
+
+        <main class="menu-grid">
+            <!-- Mousses Section -->
+            <section class="menu-section" data-price="15.90" data-category="Mousses">
+                <div class="ribbon-header">
+                    <img src="mousse_icon.png" alt="Mousse" class="section-icon">
+                    <h2>Mousses</h2>
+                    <span class="price-badge">R$ 15,90</span>
+                </div>
+                <ul class="item-list">
+                    <li data-name="Mousse de Morango"><span>Morango</span> <button class="add-btn">+</button></li>
+                    <li data-name="Mousse de Maracujá"><span>Maracujá</span> <button class="add-btn">+</button></li>
+                    <li data-name="Mousse de Limão"><span>Limão</span> <button class="add-btn">+</button></li>
+                    <li data-name="Mousse de Ninho"><span>Ninho</span> <button class="add-btn">+</button></li>
+                    <li data-name="Mousse de Chocolate"><span>Chocolate</span> <button class="add-btn">+</button></li>
+                    <li data-name="Mousse de Maracujá c/ Chocolate"><span>Maracujá c/ Chocolate</span> <button class="add-btn">+</button></li>
+                </ul>
+            </section>
+
+            <!-- Mini Tortas Section -->
+            <section class="menu-section" data-price="17.90" data-category="Mini Tortas">
+                <div class="ribbon-header">
+                    <img src="pie_icon.png" alt="Tortas" class="section-icon">
+                    <h2>Mini Tortas</h2>
+                    <span class="price-badge">R$ 17,90</span>
+                </div>
+                <ul class="item-list">
+                    <li data-name="Torta de Morango"><span>Morango</span> <button class="add-btn">+</button></li>
+                    <li data-name="Torta de Chocolate"><span>Chocolate</span> <button class="add-btn">+</button></li>
+                    <li data-name="Torta de Coco"><span>Coco</span> <button class="add-btn">+</button></li>
+                    <li data-name="Torta de Limão"><span>Limão</span> <button class="add-btn">+</button></li>
+                    <li data-name="Torta Prestígio"><span>Prestígio</span> <button class="add-btn">+</button></li>
+                </ul>
+            </section>
+
+            <!-- Bolo de Pote Section -->
+            <section class="menu-section" data-price="19.90" data-category="Bolo de Pote">
+                <div class="ribbon-header">
+                    <img src="cake_jar_icon.png" alt="Bolo de Pote" class="section-icon">
+                    <h2>Bolo de Pote</h2>
+                    <span class="price-badge">R$ 19,90</span>
+                </div>
+                <ul class="item-list">
+                    <li data-name="Bolo Pote Cenoura c/ Brigadeiro"><span>Cenoura c/ Brigadeiro</span> <button class="add-btn">+</button></li>
+                    <li data-name="Bolo Pote Chocolate"><span>Chocolate</span> <button class="add-btn">+</button></li>
+                    <li data-name="Bolo Pote Ninho"><span>Ninho</span> <button class="add-btn">+</button></li>
+                    <li data-name="Bolo Pote Ninho c/ Nutella"><span>Ninho c/ Nutella</span> <button class="add-btn">+</button></li>
+                    <li data-name="Bolo Pote Ninho c/ Morango"><span>Ninho c/ Morango</span> <button class="add-btn">+</button></li>
+                </ul>
+            </section>
+
+            <!-- Pudim Section -->
+            <section class="menu-section" data-price="19.90" data-category="Pudim de Pote">
+                <div class="ribbon-header">
+                    <img src="pudim_icon.png" alt="Pudim de Pote" class="section-icon">
+                    <h2>Pudim de Pote</h2>
+                    <span class="price-badge">R$ 19,90</span>
+                </div>
+                <ul class="item-list">
+                    <li data-name="Pudim de Pote - Leite"><span>Leite Moça</span> <button class="add-btn">+</button></li>
+                    <li data-name="Pudim de Pote - Chocolate"><span>Chocolate</span> <button class="add-btn">+</button></li>
+                </ul>
+            </section>
+
+            <!-- Geladão Cremoso Section -->
+            <section class="menu-section" data-price="7.90" data-category="Geladão Cremoso">
+                <div class="ribbon-header">
+                    <img src="popsicle_icon.png" alt="Geladão" class="section-icon">
+                    <h2>Geladão Cremoso</h2>
+                    <span class="price-badge">R$ 7,90</span>
+                </div>
+                <ul class="item-list">
+                    <li data-name="Geladão Coco"><span>Coco</span> <button class="add-btn">+</button></li>
+                    <li data-name="Geladão Morango"><span>Morango</span> <button class="add-btn">+</button></li>
+                    <li data-name="Geladão Maracujá"><span>Maracujá</span> <button class="add-btn">+</button></li>
+                    <li data-name="Geladão Ninho c/ Nutella"><span>Ninho c/ Nutella</span> <button class="add-btn">+</button></li>
+                    <li data-name="Geladão Paçoca"><span>Paçoca</span> <button class="add-btn">+</button></li>
+                </ul>
+            </section>
+        </main>
+
+        <footer>
+            <p>Feito com doçura e carinho ✨</p>
+        </footer>
+    </div>
+
+    <!-- Floating Cart Button -->
+    <div id="floating-cart" class="floating-cart hidden">
+        <button id="view-cart-btn" class="cart-main-btn">
+            <span class="cart-icon">🛒</span>
+            <span id="cart-total-badge" class="badge">R$ 0,00</span>
+        </button>
+    </div>
+
+    <!-- Modal Checkout -->
+    <div id="checkout-modal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Finalizar Pedido</h3>
+                <button class="close-modal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div id="cart-items-review" class="cart-items-review">
+                    <!-- Items will be injected here -->
+                </div>
+                <hr>
+                <form id="checkout-form">
+                    <div class="form-group">
+                        <label>Seu Nome:</label>
+                        <input type="text" id="cust-name" required placeholder="Ex: Maria Silva">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label>Tipo de Pedido:</label>
+                        <select id="order-type" required>
+                            <option value="retirada">Retirada na Loja</option>
+                            <option value="entrega">Entrega</option>
+                        </select>
+                    </div>
+
+                    <div id="delivery-fields" class="hidden">
+                        <div class="form-group">
+                            <label>Endereço Completo:</label>
+                            <textarea id="cust-address" placeholder="Rua, número, bairro e ponto de referência"></textarea>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Forma de Pagamento:</label>
+                        <select id="payment-method" required>
+                            <option value="Pix">Pix</option>
+                            <option value="Cartão de Crédito">Cartão de Crédito</option>
+                            <option value="Cartão de Débito">Cartão de Débito</option>
+                            <option value="Dinheiro">Dinheiro</option>
+                        </select>
+                    </div>
+
+                    <div id="change-field" class="form-group hidden">
+                        <label>Precisa de troco para quanto?</label>
+                        <input type="text" id="cash-change" placeholder="Ex: 50,00">
+                    </div>
+                </form>
+            </div>
+            <div class="modal-footer">
+                <div class="total-summary">Total: <span id="modal-total-value">R$ 0,00</span></div>
+                <button type="submit" form="checkout-form" class="send-whatsapp-btn">Enviar para WhatsApp 🚀</button>
+            </div>
+        </div>
+    </div>
+
+    <script type="module" src="app.js"></script>
+</body>
+</html>
